@@ -1,0 +1,5 @@
+{
+  "name": "MeteoAnalytics",
+  "description": "A professional weather analysis tool using Open-Meteo data, featuring advanced humidity calculations, interactive charts, and CSV export capabilities with an elegant Apple-inspired UI.",
+  "requestFramePermissions": []
+}
